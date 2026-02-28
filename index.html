@@ -1,0 +1,662 @@
+<!doctype html>
+<html lang="en">
+
+<!-- head section  -->
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- title  -->
+  <title>Shivam Kumar | Full Stack Developer</title>
+  <!-- favicon  -->
+  <link rel="icon" type="images" href="assets/favicon/favicon.ico" />
+  <!-- bootsrap css  -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- bootstrap font-awosome  -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <!-- google font  -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- custom css  -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- cursor  -->
+  <div id="cursor-glow"></div>
+
+  <!-- navbar  -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top py-4" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-4" href="#hero">S<span style="color: var(--accent-color)">K</span></a>
+      <button class="navbar-toggler shadow-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav align-items-center">
+          <li class="nav-item"><a class="nav-link active" href="#hero">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#expertise">Expertise</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item d-lg-block d-none ms-3">
+            <a href="#contact" class="btn btn-primary-custom px-4 py-2" style="font-size: 0.9rem">Hire Me</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- hero section  -->
+  <section id="hero" class="hero-section section-wrapper">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-7 pe-lg-5 mb-5 mb-lg-0">
+          <p class="text-muted-custom mb-2">Hi, I'm</p>
+          <h1 class="hero-title">Shivam Kumar</h1>
+          <h2 class="hero-subtitle">Professional Full Stack Developer</h2>
+          <p class="text-muted-custom fs-5 mb-5 pe-lg-5">
+            I build secure, scalable, and efficient web applications with
+            clean backend architecture and optimized databases.
+          </p>
+          <div class="d-flex gap-3">
+            <a href="#projects" class="btn btn-primary-custom">View My Projects</a>
+            <a href="#contact" class="btn btn-outline-custom">Hire Me</a>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="hero-graphic glass-card p-0">
+            <i class="fa-solid fa-server"></i>
+            <div style="position: absolute; bottom: 20px; left: 20px; background: rgba(0, 0, 0, 0.6); backdrop-filter: blur(5px); padding: 10px 20px; border-radius: 8px; border: 1px solid var(--glass-border); z-index: 2;">
+              <span style="color: #e2e8f0; font-family: monospace">&lt;?php echo "Ready to build"; ?&gt;</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- about section  -->
+  <section id="about" class="section-wrapper" 
+    style="background-color: rgba(30, 41, 59, 0.3)">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 pe-lg-5 mb-5 mb-lg-0">
+          <h2 class="section-title title-left">About <span>Me</span></h2>
+          <p class="section-subtitle subtitle-left">
+            My journey as a Full Stack Developer.
+          </p>
+          <p class="text-muted-custom fs-6 mb-4">
+            I am a dedicated Full Stack Developer specializing in PHP
+            Development and MySQL Database Design. I have a strong track
+            record of building Admin Dashboards, Library Management Systems,
+            and structural data applications.
+          </p>
+          <p class="text-muted-custom fs-6 mb-4">
+            My focus is always on writing clean code, maintaining robust
+            security protocols, and ensuring optimal database performance so
+            your business logic runs flawlessly.
+          </p>
+          <a href="#contact" class="btn btn-outline-custom mt-2">Let's Talk</a>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="about-stat-card">
+            <div class="about-stat-icon">
+              <i class="fa-solid fa-briefcase"></i>
+            </div>
+            <div>
+              <h3 class="fw-bold text-white mb-1">1+ Years</h3>
+              <p class="text-muted-custom mb-0">
+                Professional Full stack Experience
+              </p>
+            </div>
+          </div>
+          <div class="about-stat-card">
+            <div class="about-stat-icon">
+              <i class="fa-solid fa-check-double"></i>
+            </div>
+            <div>
+              <h3 class="fw-bold text-white mb-1">20+ Projects</h3>
+              <p class="text-muted-custom mb-0">
+                Successfully Completed & Deployed
+              </p>
+            </div>
+          </div>
+          <div class="about-stat-card">
+            <div class="about-stat-icon">
+              <i class="fa-solid fa-server"></i>
+            </div>
+            <div>
+              <h3 class="fw-bold text-white mb-1">100% Focus</h3>
+              <p class="text-muted-custom mb-0">On Core Backend Expertise</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- expertise  -->
+  <section id="expertise" class="section-wrapper">
+    <div class="container">
+      <h2 class="section-title">My <span>Expertise</span></h2>
+      <p class="section-subtitle">
+        What I bring to the table technically and strategically.
+      </p>
+      <div class="row g-4 mt-2">
+        <div class="col-lg-4 col-md-6">
+          <div class="glass-card expertise-card">
+            <div class="icon-box"><i class="fa-brands fa-php"></i></div>
+            <h4 class="mb-3">PHP Application Dev</h4>
+            <p class="text-muted-custom mb-0">
+              Building robust, scalable server-side applications with modern
+              PHP practices and secure session management.
+            </p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="glass-card expertise-card">
+            <div class="icon-box"><i class="fa-solid fa-database"></i></div>
+            <h4 class="mb-3">MySQL Architecture</h4>
+            <p class="text-muted-custom mb-0">
+              Designing normalized, high-performance database schemas, writing
+              complex joins, and optimizing queries.
+            </p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="glass-card expertise-card">
+            <div class="icon-box"><i class="fa-solid fa-chart-line"></i></div>
+            <h4 class="mb-3">Admin Dashboards</h4>
+            <p class="text-muted-custom mb-0">
+              Creating secure, data-rich control panels for business
+              management, analytics, and user role tracking.
+            </p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="glass-card expertise-card">
+            <div class="icon-box">
+              <i class="fa-solid fa-folder-tree"></i>
+            </div>
+            <h4 class="mb-3">CRUD Systems</h4>
+            <p class="text-muted-custom mb-0">
+              Developing intuitive backend logic for continuous data creation,
+              reading, updating, and deletion.
+            </p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="glass-card expertise-card">
+            <div class="icon-box">
+              <i class="fa-solid fa-network-wired"></i>
+            </div>
+            <h4 class="mb-3">API Integration</h4>
+            <p class="text-muted-custom mb-0">
+              Connecting third-party services, payment gateways, and creating
+              secure RESTful endpoints for your apps.
+            </p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="glass-card expertise-card">
+            <div class="icon-box"><i class="fa-solid fa-gauge-high"></i></div>
+            <h4 class="mb-3">Performance Optimization</h4>
+            <p class="text-muted-custom mb-0">
+              Refactoring legacy code, preventing SQL injection, and ensuring
+              faster load times for heavy applications.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- exeperience  -->
+  <section id="experience" class="section-wrapper" 
+    style="background-color: rgba(30, 41, 59, 0.3)">
+    <div class="container">
+      <h2 class="section-title">Professional <span>Experience</span></h2>
+      <p class="section-subtitle">
+        My journey and professional roles over the years.
+      </p>
+      <div class="row justify-content-center mt-4">
+        <div class="col-lg-8">
+          <div class="timeline">
+            <div class="timeline-item">
+              <h4 class="mb-1 text-white">PHP Developer</h4>
+              <span class="text-muted-custom d-block mb-3" style="color: var(--accent-color)">
+                <i class="fa-regular fa-calendar me-2"></i>2024 - Present | Freelance Projects
+              </span>
+              <p class="text-muted-custom">
+                Developed custom web applications for various clients. Focused
+                on secure backend architecture, authentication systems, and
+                seamless database integration using raw PHP and modern
+                frameworks.
+              </p>
+            </div>
+            <div class="timeline-item">
+              <h4 class="mb-1 text-white">Backend Developer</h4>
+              <span class="text-muted-custom d-block mb-3" style="color: var(--accent-color)">
+                <i class="fa-regular fa-calendar me-2"></i>2023 - 2024 | Academic Projects
+              </span>
+              <p class="text-muted-custom">
+                Led the backend development for university-level projects.
+                Designed relational databases, managed session handling, and
+                created administrative control systems.
+              </p>
+            </div>
+            <div class="timeline-item">
+              <h4 class="mb-1 text-white">Library Management System Lead</h4>
+              <span class="text-muted-custom d-block mb-3" style="color: var(--accent-color)">
+                <i class="fa-regular fa-calendar me-2"></i>2022 - 2023 | Independent Project
+              </span>
+              <p class="text-muted-custom">
+                Architected a complete library system featuring inventory
+                tracking, user fines computation, book issuance logging, and
+                an administrative dashboard.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- interaction  -->
+  <section id="interaction" class="section-wrapper">
+    <div class="container">
+      <h2 class="section-title">How I <span>Work</span></h2>
+      <p class="section-subtitle">
+        My professional principles and workflow methodology.
+      </p>
+      <div class="row g-4 mt-2">
+        <div class="col-lg-3 col-md-6 text-center">
+          <div class="glass-card pt-5 pb-5">
+            <i class="fa-regular fa-comments icon-box mb-3 d-block mx-auto"></i>
+            <h5 class="text-white mb-2">Clear Communication</h5>
+            <p class="text-muted-custom fs-6 mb-0">
+              Keeping clients updated at every step.
+            </p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 text-center">
+          <div class="glass-card pt-5 pb-5">
+            <i class="fa-solid fa-sitemap icon-box mb-3 d-block mx-auto"></i>
+            <h5 class="text-white mb-2">Structured Planning</h5>
+            <p class="text-muted-custom fs-6 mb-0">
+              Database schemas before writing code.
+            </p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 text-center">
+          <div class="glass-card pt-5 pb-5">
+            <i class="fa-solid fa-shield-halved icon-box mb-3 d-block mx-auto"></i>
+            <h5 class="text-white mb-2">Secure Coding</h5>
+            <p class="text-muted-custom fs-6 mb-0">
+              Preventing SQLi and securing sessions.
+            </p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 text-center">
+          <div class="glass-card pt-5 pb-5">
+            <i class="fa-regular fa-clock icon-box mb-3 d-block mx-auto"></i>
+            <h5 class="text-white mb-2">Timely Delivery</h5>
+            <p class="text-muted-custom fs-6 mb-0">
+              Respecting deadlines and milestones.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- skills  -->
+  <section id="skills" class="section-wrapper" 
+    style="background-color: rgba(30, 41, 59, 0.3)">
+    <div class="container">
+      <h2 class="section-title">Technical <span>Skills</span></h2>
+      <p class="section-subtitle">
+        Technologies and tools I use to build scalable applications.
+      </p>
+
+      <div class="row g-5 mt-2 mb-5">
+        <div class="col-lg-6">
+          <div class="progress-wrapper">
+            <div class="progress-label">
+              <span class="text-white">PHP</span><span style="color: var(--accent-color)">90%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar" style="width: 90%"></div>
+            </div>
+          </div>
+          <div class="progress-wrapper">
+            <div class="progress-label">
+              <span class="text-white">MySQL</span><span style="color: var(--accent-color)">85%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar" style="width: 85%"></div>
+            </div>
+          </div>
+          <div class="progress-wrapper">
+            <div class="progress-label">
+              <span class="text-white">JavaScript / AJAX</span><span style="color: var(--accent-color)">75%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar" style="width: 75%"></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="progress-wrapper">
+            <div class="progress-label">
+              <span class="text-white">HTML5</span><span style="color: var(--accent-color)">95%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar" style="width: 95%"></div>
+            </div>
+          </div>
+          <div class="progress-wrapper">
+            <div class="progress-label">
+              <span class="text-white">CSS3</span><span style="color: var(--accent-color)">90%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar" style="width: 90%"></div>
+            </div>
+          </div>
+          <div class="progress-wrapper">
+            <div class="progress-label">
+              <span class="text-white">Bootstrap 5</span><span style="color: var(--accent-color)">90%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar" style="width: 90%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center tech-tags mt-4">
+        <span class="badge-custom"><i class="fa-solid fa-server me-2"></i>Backend Development</span>
+        <span class="badge-custom"><i class="fa-solid fa-database me-2"></i>DatabaseArchitecture</span>
+        <span class="badge-custom"><i class="fa-solid fa-plug me-2"></i>RESTful APIs</span>
+        <span class="badge-custom"><i class="fa-solid fa-chart-line me-2"></i>Admin Panels</span>
+        <span class="badge-custom"><i class="fa-solid fa-lock me-2"></i>Session Management</span>
+        <span class="badge-custom"><i class="fa-brands fa-git-alt me-2"></i>Git & GitHub</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- projects  -->
+  <section id="projects" class="section-wrapper">
+    <div class="container">
+      <h2 class="section-title">Featured <span>Projects</span></h2>
+      <p class="section-subtitle">
+        A selection of my best backend and full-stack work.
+      </p>
+
+      <div class="row g-4 mt-2">
+        <div class="col-lg-4 col-md-6">
+          <div class="glass-card project-card">
+            <div class="project-img">
+              <i class="fa-solid fa-book-open"></i>
+            </div>
+            <h4 class="mb-2 text-white fs-5">Library Management</h4>
+            <p class="text-muted-custom fs-6 mb-3 flex-grow-1">
+              Book inventory, member registrations, fine calculations, and
+              secure admin controls.
+            </p>
+            <div class="mb-4">
+              <span class="tech-stack-badge">PHP</span>
+              <span class="tech-stack-badge">MySQL</span>
+              <span class="tech-stack-badge">Bootstrap</span>
+            </div>
+            <div class="d-flex gap-2 mt-auto">
+              <a href="#" class="btn btn-primary-custom btn-sm w-50"><i class="fa-solid fa-link"></i> Demo</a>
+              <a href="#" class="btn btn-outline-custom btn-sm w-50"><i class="fa-brands fa-github"></i> Code</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="glass-card project-card">
+            <div class="project-img">
+              <i class="fa-solid fa-users-rectangle"></i>
+            </div>
+            <h4 class="mb-2 text-white fs-5">Student Portal System</h4>
+            <p class="text-muted-custom fs-6 mb-3 flex-grow-1">
+              Secure portal for grades, materials, and profiles with a teacher
+              backend panel.
+            </p>
+            <div class="mb-4">
+              <span class="tech-stack-badge">PHP</span>
+              <span class="tech-stack-badge">JS / AJAX</span>
+              <span class="tech-stack-badge">MySQL</span>
+            </div>
+            <div class="d-flex gap-2 mt-auto">
+              <a href="#" class="btn btn-primary-custom btn-sm w-50"><i class="fa-solid fa-link"></i> Demo</a>
+              <a href="#" class="btn btn-outline-custom btn-sm w-50"><i class="fa-brands fa-github"></i> Code</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="glass-card project-card">
+            <div class="project-img"><i class="fa-solid fa-qrcode"></i></div>
+            <h4 class="mb-2 text-white fs-5">QR Attendance</h4>
+            <p class="text-muted-custom fs-6 mb-3 flex-grow-1">
+              Generates and scans QR codes, logging attendance directly into a
+              database in real-time.
+            </p>
+            <div class="mb-4">
+              <span class="tech-stack-badge">PHP API</span>
+              <span class="tech-stack-badge">AJAX</span>
+              <span class="tech-stack-badge">MySQL</span>
+            </div>
+            <div class="d-flex gap-2 mt-auto">
+              <a href="#" class="btn btn-primary-custom btn-sm w-50"><i class="fa-solid fa-link"></i> Demo</a>
+              <a href="#" class="btn btn-outline-custom btn-sm w-50"><i class="fa-brands fa-github"></i> Code</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="glass-card project-card">
+            <div class="project-img">
+              <i class="fa-solid fa-chart-pie"></i>
+            </div>
+            <h4 class="mb-2 text-white fs-5">Admin Dashboard</h4>
+            <p class="text-muted-custom fs-6 mb-3 flex-grow-1">
+              Reusable dashboard template with dynamic charts, user roles, and
+              CRUD operations.
+            </p>
+            <div class="mb-4">
+              <span class="tech-stack-badge">PHP MVC</span>
+              <span class="tech-stack-badge">Chart.js</span>
+              <span class="tech-stack-badge">MySQL</span>
+            </div>
+            <div class="d-flex gap-2 mt-auto">
+              <a href="#" class="btn btn-primary-custom btn-sm w-50"><i class="fa-solid fa-link"></i> Demo</a>
+              <a href="#" class="btn btn-outline-custom btn-sm w-50"><i class="fa-brands fa-github"></i> Code</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="glass-card project-card">
+            <div class="project-img">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </div>
+            <h4 class="mb-2 text-white fs-5">E-Commerce Backend</h4>
+            <p class="text-muted-custom fs-6 mb-3 flex-grow-1">
+              A custom shopping cart API featuring secure checkout and
+              inventory management.
+            </p>
+            <div class="mb-4">
+              <span class="tech-stack-badge">PHP</span>
+              <span class="tech-stack-badge">Stripe API</span>
+              <span class="tech-stack-badge">MySQL</span>
+            </div>
+            <div class="d-flex gap-2 mt-auto">
+              <a href="#" class="btn btn-primary-custom btn-sm w-50"><i class="fa-solid fa-link"></i> Demo</a>
+              <a href="#" class="btn btn-outline-custom btn-sm w-50"><i class="fa-brands fa-github"></i> Code</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="glass-card project-card">
+            <div class="project-img"><i class="fa-solid fa-film"></i></div>
+            <h4 class="mb-2 text-white fs-5">Movie Downloader App</h4>
+            <p class="text-muted-custom fs-6 mb-3 flex-grow-1">
+              A content delivery application with optimized search
+              capabilities and secure file links.
+            </p>
+            <div class="mb-4">
+              <span class="tech-stack-badge">PHP Core</span>
+              <span class="tech-stack-badge">MySQL</span>
+              <span class="tech-stack-badge">HTML/CSS</span>
+            </div>
+            <div class="d-flex gap-2 mt-auto">
+              <a href="#" class="btn btn-primary-custom btn-sm w-50"><i class="fa-solid fa-link"></i> Demo</a>
+              <a href="#" class="btn btn-outline-custom btn-sm w-50"><i class="fa-brands fa-github"></i> Code</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- contact  -->
+  <section id="contact" class="section-wrapper" 
+    style="background-color: rgba(30, 41, 59, 0.3)">
+    <div class="container">
+      <h2 class="section-title">Get In <span>Touch</span></h2>
+      <p class="section-subtitle">
+        Have a project in mind? Let's discuss your backend architecture.
+      </p>
+
+      <div class="row g-5 mt-3">
+        <div class="col-lg-5">
+          <div class="contact-info-box">
+            <h3 class="text-white mb-4 fw-bold">Let's Connect</h3>
+            <p class="text-muted-custom mb-5">
+              Whether you need a new database designed from scratch, an admin
+              panel built, or just want to chat about code, feel free to drop
+              a message.
+            </p>
+
+            <div class="contact-detail">
+              <div class="contact-icon">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div>
+                <h6 class="text-white mb-1 fw-bold">Email Me</h6>
+                <p class="text-muted-custom mb-0">contact@shivamkumar.com</p>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <div class="contact-icon">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div>
+                <h6 class="text-white mb-1 fw-bold">Location</h6>
+                <p class="text-muted-custom mb-0">
+                  Available Worldwide (Remote)
+                </p>
+              </div>
+            </div>
+
+            <h6 class="text-white mt-5 mb-3 fw-bold">Social Profiles</h6>
+            <div class="footer-social-links">
+              <a href="#" title="GitHub" class="me-3 text-decoration-none github">
+                <i class="bi bi-github fs-4"></i>
+              </a>
+
+              <a href="#" title="LinkedIn" class="me-3 text-decoration-none linkedin">
+                <i class="bi bi-linkedin fs-4"></i>
+              </a>
+
+              <a href="#" title="Twitter / X" class="text-decoration-none twitter">
+                <i class="bi bi-twitter-x fs-4"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="glass-card">
+            <form class="animated-form p-4">
+              <div class="row g-3 mb-4">
+                <div class="col-md-6">
+                  <div class="form-floating">
+                    <input type="text" class="form-control custom-input" id="fullName" placeholder="John Doe" required />
+                    <label for="fullName">Full Name</label>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="form-floating">
+                    <input type="email" class="form-control custom-input" id="emailAdd" placeholder="john@example.com" required />
+                    <label for="emailAdd">Email Address</label>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mb-4 form-floating">
+                <input type="text" class="form-control custom-input" id="subject" placeholder="Project Inquiry" required />
+                <label for="subject">Subject</label>
+              </div>
+
+              <div class="mb-5 form-floating">
+                <textarea class="form-control custom-input" id="message" placeholder="Tell me about your project..." style="height: 150px" required></textarea>
+                <label for="message">Message</label>
+              </div>
+
+              <button type="submit" class="btn btn-primary-custom w-100 py-3 fs-5 pulse-btn">
+                <i class="fa-solid fa-paper-plane me-2"></i> Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- footer  -->
+  <footer class="pt-2 pb-2" 
+    style="border-top: 1px solid var(--border-color); background: rgba(15, 23, 42, 0.95); position: relative; z-index: 1;">
+    <div class="container py-3">
+      <div class="row align-items-center text-center text-md-start">
+        <div class="col-md-6 mb-2 mb-md-0">
+          <small class="text-white-50">
+            © 2026 Shivam Kumar. All Rights Reserved.
+          </small>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <small class="text-white-50">
+            Designed with ❤️ by
+            <a href="https://www.linkedin.com/in/shivam-kumar-28cse23/" target="_blank" class="text-success text-decoration-none fw-semibold">
+              Shivam Kumar
+            </a>
+          </small>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back To Top Button -->
+<button id="backToTop" class="back-to-top">
+    <i class="bi bi-arrow-up"></i>
+</button>
+
+  <!-- Custom JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
